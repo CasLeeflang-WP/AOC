@@ -1,0 +1,14 @@
+day1/day1.py
+  h_7ecb5f6cd93c2b 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "27beec1964721833f594bd7cf19f82f9c27843d1",
+  "prompts": {},
+  "humans": {
+    "h_7ecb5f6cd93c2b": {
+      "author": "Cas <cas.leeflang@wolfpackit.nl>"
+    }
+  }
+}
