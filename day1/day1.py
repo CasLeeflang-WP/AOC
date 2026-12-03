@@ -6,5 +6,5 @@ counts = Counter(inputs).most_common()[:-4:-1]
 
 total = 1 
 for x,y in counts:
-    total = total * int(x)
+    total *= int(x)
 print (total)
